@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "LoginConsole": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
